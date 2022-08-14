@@ -84,7 +84,7 @@
  
 ![image](https://user-images.githubusercontent.com/109777077/184523047-b499ff7d-0f9a-49d3-b4d9-b34463450915.png)
 
-2.เปิด PowerShell แล้ว ใช้คำสั่ง	git config –global user.email “” และ 	$ git config –global user.name “” ไม่จำเป็นต้องเป็น email และ Username เดียวกันกับใน github
+2.เปิด PowerShell แล้ว ใช้คำสั่ง	`git config –global user.email “”` และ 	`$ git config –global user.name “” `ไม่จำเป็นต้องเป็น email และ Username เดียวกันกับใน github
 
 ![image](https://user-images.githubusercontent.com/110613702/184523490-11605fca-da82-4c26-90be-2ca2a15047a0.png)
 
