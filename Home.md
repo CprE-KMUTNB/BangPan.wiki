@@ -6,7 +6,7 @@ Text editor : [Vscode](https://github.com/CprE-KMUTNB/BangPan/wiki/%E0%B8%95%E0%
 
 Source Code Control  : [Github](https://github.com/CprE-KMUTNB/BangPan/wiki/Github)
 
-Version control      : git
+Version control      : [git](https://github.com/CprE-KMUTNB/BangPan/wiki/Git)
 
 ## ---Front end---
 UI : [React(Javascript)](https://github.com/CprE-KMUTNB/BangPan/wiki/%E0%B9%80%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99-React)
