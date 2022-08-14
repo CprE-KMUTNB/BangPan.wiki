@@ -1,4 +1,4 @@
-**Git – ติดตั้ง**
+##  **Git – ติดตั้ง**
 
 1.ไปที่เว็ป https://git-scm.com/
  
@@ -17,34 +17,101 @@
  
 ![image](https://user-images.githubusercontent.com/109777077/184523050-786b0a93-54ed-4594-a5e6-77948ea798b0.png)
 
-5.กด next แล้วกด install จึงติดตั้งสำเร็จ
+5.เลือกตำแหน่งไฟล์
  
-![image](https://user-images.githubusercontent.com/109777077/184523049-7b3b2e05-4e6f-4b71-9957-d2dbfaed67dd.png)
+![image](https://user-images.githubusercontent.com/110613702/184523518-d789f4a8-0e73-45fd-8c2c-4fffcdf8b379.png)
+
+6.เลือก option ที่ต้องการจะติดตั้ง แล้วกด next
+
+![image](https://user-images.githubusercontent.com/110613702/184523522-e07c82a5-2e23-4a77-8356-4b302766bbaa.png)
+
+7.กด Next
+
+![image](https://user-images.githubusercontent.com/110613702/184523526-36721c5a-44f5-4582-ae57-c536795b689f.png)
+
+8.กด install
+
+![image](https://user-images.githubusercontent.com/110613702/184523530-d2fedf99-bd60-4df7-a67f-e0770ad73b66.png)
+
+9.กด Next
+
+![image](https://user-images.githubusercontent.com/110613702/184523544-b43d6bc2-7342-4fdc-b83f-4b73ea06d901.png)
+
+10.กด Next
+
+![image](https://user-images.githubusercontent.com/110613702/184523554-c2d793b6-c6f8-41b0-b47c-4cfaf70038e9.png)
+
+11.กด Next
+
+![image](https://user-images.githubusercontent.com/110613702/184523563-e52c3a98-5a39-46e4-b377-33c2b9b1b934.png)
+
+12. กด Next
+
+![image](https://user-images.githubusercontent.com/110613702/184523568-1f15db95-a474-4f35-936a-b19c1b315a31.png)
+
+13. กด Next 
+
+![image](https://user-images.githubusercontent.com/110613702/184523578-9f6aa84a-88ee-4cb9-9fa9-bf1bcdb9e684.png)
+
+14. กด Next
+
+![image](https://user-images.githubusercontent.com/110613702/184523582-5ab3180b-7594-4b39-9289-e7a9bff17d0c.png)
+
+15.กด Next
+
+![image](https://user-images.githubusercontent.com/110613702/184523590-6b6acd5c-72ec-4259-9f6f-296309fb365c.png)
+
+16.กด Next
+
+![image](https://user-images.githubusercontent.com/110613702/184523595-43edeb88-a7ee-4552-af09-842ae2e1aaf0.png)
+
+17.กด Next
+
+![image](https://user-images.githubusercontent.com/110613702/184523610-39350c56-4267-4ffe-8ba1-4ec079873eeb.png)
+
+18.กด Next
+
+![image](https://user-images.githubusercontent.com/110613702/184523617-b08cbfe4-4d2b-4daa-b39f-e59fd26be15e.png)
+
+19.กด Finish
+
+![image](https://user-images.githubusercontent.com/110613702/184523627-29d0df6f-10c2-45ef-8f18-6cbb00aa0d31.png)
 
 
-
-**Git – ตั้งค่า**
+## **Git – ตั้งค่า**
 
 1.เมื่อติดตั้งเสร็จให้ติ๊ก Launch Git Bash
  
 ![image](https://user-images.githubusercontent.com/109777077/184523047-b499ff7d-0f9a-49d3-b4d9-b34463450915.png)
 
-2.ใช้คำสั่ง 
-$ git config –global user.email “” และ $ git config –global user.name “”
+2.เปิด PowerShell แล้ว ใช้คำสั่ง	git config –global user.email “” และ 	$ git config –global user.name “” ไม่จำเป็นต้องเป็น email และ Username เดียวกันกับใน github
+
+![image](https://user-images.githubusercontent.com/110613702/184523490-11605fca-da82-4c26-90be-2ca2a15047a0.png)
+
 
 3.ตั้งค่าเสร็จสิ้น
 
 
 
-**เชื่อม GitHub ด้วย Git**
+## **เชื่อม GitHub กับ VScode ด้วย Git**
 
-1.ติดตั้ง Git
-
-2.สร้าง Repository บน GitHub
+1.สร้าง Repository บน GitHub
  
-![image](https://user-images.githubusercontent.com/109777077/184523107-a5d9bc8c-23ef-459c-8cc7-4abd63b1ff50.png)
-![image](https://user-images.githubusercontent.com/109777077/184523108-85f6ac6e-543a-436e-a4bd-ab67df91eb05.png)
-![image](https://user-images.githubusercontent.com/109777077/184523111-39ea3f7b-37c3-492b-9dfe-b803d3764d2c.png)
+* 1.1.1 กรณียังไม่ได้สร้าง Repository บน GitHub ให้ทำกกด Create a new responsitory
+![image](https://user-images.githubusercontent.com/110613702/184523677-4d391923-25b0-464c-888f-216a6810b3d6.png)
+
+* 1.1.2 ทำการตั้งค่า แล้วทำการกด Create Repository
+
+![image](https://user-images.githubusercontent.com/110613702/184523680-11d88ede-e0af-4904-a552-88724d656997.png)
+
+* 1.2.1  กรณีมี  Repository บน GitHub ให้ทำการ เพิ่ม บัญชี access ที่ ต้องการจะเชื่อมกับ github
+
+![image](https://user-images.githubusercontent.com/110613702/184523685-13d60108-ec6b-41ac-b765-ea7c9836a994.png)
+
+2.ทำการ copy link จาก Github
+
+![image](https://user-images.githubusercontent.com/110613702/184523692-77542e19-a0b8-45d0-b182-421d03553237.png)
+
 
 3.ไปที่ settings บน Visual Studio Code
  
@@ -64,16 +131,46 @@ $ git config –global user.email “” และ $ git config –global user.n
 
 7.ตั้ง Commit message แล้วกด Commit
 
-8. Add remote repository
+![image](https://user-images.githubusercontent.com/110613702/184523698-245c468a-88d9-4aae-9cdb-4351404d7c02.png)
+
+8.ใส่ link github
 กด ctrl+shift+p แล้วพิมพ์ add remote แล้วทำการใส่link repository
 
-![image](https://user-images.githubusercontent.com/109777077/184523129-e5fc4aaa-1c8f-4c2e-b680-a73b5f71fc5c.png)
-![image](https://user-images.githubusercontent.com/109777077/184523130-c6e71c53-1ab0-4470-bab4-b84a20c0e537.png)
-![image](https://user-images.githubusercontent.com/109777077/184523132-f7a930e0-8a05-4afa-b76e-d67a94e08aae.png)
+![image](https://user-images.githubusercontent.com/110613702/184523719-e3d53f39-e5dc-4cee-866b-af4208a7a28e.png)
 
-9. กดรูปก้อนเมฆซ้ายล่างเพื่อPublish จากนั้นทำการ login เชื่อม github
+9.ตั้งชื่อ remote
  
-![image](https://user-images.githubusercontent.com/109777077/184523134-5ccbbf5a-a6c0-4de0-a936-387d97c0d98e.png)
-![image](https://user-images.githubusercontent.com/109777077/184523138-4bbc77e9-432c-421c-8e96-f643cf598629.png)
+![image](https://user-images.githubusercontent.com/110613702/184523727-d6927552-5399-42b4-aa4f-0d7a9697e6ee.png)
 
-10.เชื่อมสำเร็จ
+10.เลือก Brach ที่ต้องการ
+
+![image](https://user-images.githubusercontent.com/110613702/184523730-86f00b41-a6ee-411c-b8bb-7f4c74281e42.png)
+
+11. หลังจากนั้น ไฟล์ใน github จะถูกดึงเข้าเครื่องเรียบร้อย
+
+![image](https://user-images.githubusercontent.com/110613702/184523734-eeb859a2-05c3-41c4-966a-bcd7cbd77e47.png)
+
+12.ทดลองเพิ่ม ไฟล์
+
+![image](https://user-images.githubusercontent.com/110613702/184523739-01499ab5-1a44-40f1-b693-b9f427c6fc38.png)
+![image](https://user-images.githubusercontent.com/110613702/184523740-de8bd562-8661-4e1b-93f3-b48945471caf.png)
+
+13.พิมคำอธิบาย
+
+![image](https://user-images.githubusercontent.com/110613702/184523747-11269c7f-5944-46c4-baac-a59e66e13cef.png)
+
+14.เลือก commit & sync
+
+![image](https://user-images.githubusercontent.com/110613702/184523749-2b9ba80d-aeee-493d-9760-b1d6c3266972.png)
+
+15.เลือก Save All & commit
+
+![image](https://user-images.githubusercontent.com/110613702/184523753-2041c2a0-4e9f-4ebf-bbe4-9ede546f0612.png)
+
+16.เลือก OK
+
+![image](https://user-images.githubusercontent.com/110613702/184523759-5dd2f5cd-5247-4fdf-b950-b2ffdd6dd996.png)
+
+17.เสร็จสิ้น
+
+![image](https://user-images.githubusercontent.com/110613702/184523766-bf58de97-45c2-4302-87a4-ab1fc03ec771.png)
