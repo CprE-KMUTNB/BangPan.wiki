@@ -1,5 +1,5 @@
 
-1.ทำการเปิด terminal ใน Vscode แล้วพิมพ์คำสั่ง pip install django
+1.ทำการเปิด terminal ใน Vscode แล้วพิมพ์คำสั่ง `pip install django`
 
 ![image](https://user-images.githubusercontent.com/110613702/183256226-93e24c2a-2448-40e7-815d-3754b5dab166.png)
 
