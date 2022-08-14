@@ -15,11 +15,11 @@ Browser(Debug)       : Chrome
 
 Desigh Tools         : Canvas
 
-Deplotment Tools     : Jenkins/[Heroku](https://github.com/CprE-KMUTNB/BangPan/wiki/Heroku)/[Ngrock](https://github.com/CprE-KMUTNB/BangPan/wiki/%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87Ngrock)
+Deplotment Tools     : [Heroku](https://github.com/CprE-KMUTNB/BangPan/wiki/Heroku)/[Ngrock](https://github.com/CprE-KMUTNB/BangPan/wiki/%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87Ngrock)
 
 ## ---Data base---
 
-Cloud Storage : Dropbox/Amazon S3
+Cloud Storage : Dropbox
 
 Data Base : [MongoDB](https://github.com/CprE-KMUTNB/BangPan/wiki/MongoDB)/[MySQL](https://github.com/CprE-KMUTNB/BangPan/wiki/MySQL)
 
